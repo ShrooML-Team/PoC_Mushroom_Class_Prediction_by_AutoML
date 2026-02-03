@@ -1,4 +1,4 @@
-# PoC_Mushroom_Class_Prediction_by_AutoML 🍄
+# PoC Mushroom Class Prediction by AutoML 
 
 This repository is a **proof of concept** demonstrating that it is possible to classify mushrooms as **edible** or **poisonous** based on their features, using our AutoML package and an open-source Kaggle dataset.
 
